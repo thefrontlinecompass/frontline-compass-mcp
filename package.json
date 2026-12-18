@@ -1,0 +1,51 @@
+{
+  "name": "frontline-compass-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AI assistants: sourced news, key facts and open data on the Russia\u2013Ukraine war, NATO's eastern flank and the energy war, from Frontline Compass.",
+  "type": "module",
+  "bin": {
+    "frontline-compass-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ukraine",
+    "russia",
+    "war",
+    "news",
+    "osint",
+    "nato",
+    "open-data",
+    "claude",
+    "ai-tools"
+  ],
+  "homepage": "https://thefrontlinecompass.com/api/v1/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thefrontlinecompass/frontline-compass-mcp.git"
+  },
+  "author": "Frontline Compass (https://thefrontlinecompass.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
